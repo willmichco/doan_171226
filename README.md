@@ -3,7 +3,7 @@
 Website nhà hàng pasta **KNEAD THE PASTA** của nhóm **THE MINDFULS**.
 Giao diện, prototype và hiệu ứng được hoàn thiện từ file Figma *KNEAD THE PASTA | PROTOTYPE WEBSITE* của nhóm.
 
-- Desktop thiết kế theo khung **1440**. Mobile thiết kế theo khung **390 × 755** (Trang chủ và Đặt bàn).
+- Desktop thiết kế theo khung **1440**. Mobile thiết kế theo khung **390 × 844** (iPhone 14, đúng yêu cầu của trường) cho Trang chủ và Đặt bàn.
   Các trang còn lại cũng tự co giãn khi xem trên điện thoại.
 - Site tĩnh gồm HTML, CSS và JavaScript thuần: không cần cài đặt, không có bước build, không có backend.
 - **UI Style Guide** nằm ngay trên site: [`styleguide.html`](styleguide.html), có link ở cuối mọi trang.
@@ -112,7 +112,7 @@ Plugin **html.to.design** (miễn phí, có giới hạn số lần import) chuy
 
 1. Đưa site lên GitHub Pages (mục 2).
 2. Trong Figma, mở *Plugins → html.to.design*, dán link từng trang.
-3. Chọn khung **1440** cho desktop và **390** cho mobile.
+3. Chọn khung **1440** cho desktop và **390** cho mobile (thiết bị xem prototype: iPhone 14, 390 × 844).
 
 ## 8. Chỉnh sửa nhanh
 
