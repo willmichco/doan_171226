@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UI Style Guide – KNEAD THE PASTA</title>
+<meta name="description" content="Design system của website KNEAD THE PASTA: màu, chữ, nút, form, menu, hiệu ứng.">
+<meta name="theme-color" content="#49471c">
+<meta property="og:title" content="UI Style Guide – KNEAD THE PASTA">
+<meta property="og:description" content="Design system của website KNEAD THE PASTA: màu, chữ, nút, form, menu, hiệu ứng.">
+<meta property="og:image" content="assets/img/k/dish-verde-calma.jpg">
+<link rel="icon" type="image/png" href="assets/brand/favicon.png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Mrs+Saint+Delafield&family=Roboto:wght@300;400;500;700&family=Rubik:wght@800&display=swap">
+<link rel="stylesheet" href="assets/css/main.css">
+<script>(function(d){d.className=d.className.replace('no-js','js');try{if(sessionStorage.getItem('kn-nav')){d.classList.add('is-arriving');sessionStorage.removeItem('kn-nav')}}catch(e){}})(document.documentElement)</script>
+</head>
+<body class="page-sg">
+<a class="skip" href="#main">Skip to content</a>
+<div class="curtain" aria-hidden="true"><span class="logo-mark"></span></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="rough" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="1.5"/></filter></svg>
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="index.html" aria-label="KNEAD THE PASTA – home"><span class="logo-mark"></span></a>
+    <nav class="nav" aria-label="Main">
+      <a class="tlink" href="menu.html">Menu</a>
+      <a class="tlink" href="experience.html">Experience</a>
+      <a class="tlink" href="story.html">Story</a>
+      <a class="tlink" href="moments.html">Moments</a>
+    </nav>
+    <a class="btn cta" href="reservation.html">Make a reservation</a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav" aria-label="Mobile menu">
+  <ul>
+    <li><a class="mlink" style="--i:0" href="menu.html">Menu</a></li>
+    <li><a class="mlink" style="--i:1" href="experience.html">Experience</a></li>
+    <li><a class="mlink" style="--i:2" href="story.html">Story</a></li>
+    <li><a class="mlink" style="--i:3" href="moments.html">Moments</a></li>
+  </ul>
+  <div class="mnav-cta" style="--i:4"><a class="btn" href="reservation.html">Booking</a></div>
+  <div class="mnav-foot">
+    <p>Monday – Sunday<br>11:00 – 22:00<br>1st Floor, 0123 Complex,<br>An Khanh, HCMC</p>
+    <span class="ill ill-plate-chef" aria-hidden="true"></span>
+  </div>
+</div>
+<main id="main">
+<section class="sec-olive sg-top">
+  <div class="wrap">
+    <span class="chip">Design system · v1.0 · 12/2026</span>
+    <h1 class="display h1" style="margin:22px 0 14px">UI Style Guide</h1>
+    <p class="body">Bộ quy chuẩn giao diện cho website KNEAD THE PASTA, rút từ file Figma của nhóm THE MINDFULS. Mọi thành phần bên dưới là code thật đang chạy trên site — rê chuột, bấm, dùng bàn phím để xem trạng thái. Các ô có nhãn <em>Hover / Focus / Pressed</em> được "ghim" trạng thái để so sánh cạnh nhau.</p>
+  </div>
+</section>
+
+<section class="sg-body">
+  <div class="wrap sg-layout">
+    <nav class="sg-nav" aria-label="Mục lục style guide">
+      <a href="#sg-colors">Màu sắc</a>
+      <a href="#sg-type">Typography</a>
+      <a href="#sg-buttons">Buttons</a>
+      <a href="#sg-forms">Form controls</a>
+      <a href="#sg-cards">Cards</a>
+      <a href="#sg-nav">Menu desktop</a>
+      <a href="#sg-mnav">Menu mobile</a>
+      <a href="#sg-mobile">Mobile 390</a>
+      <a href="#sg-motion">Hiệu ứng</a>
+      <a href="#sg-grid">Lưới & khoảng cách</a>
+      <a href="#sg-flow">User flow</a>
+      <a href="#sg-assets">Hình ảnh</a>
+    </nav>
+    <div>
+
+<section class="sg-sec" id="sg-colors" aria-labelledby="h-colors">
+  <h2 class="thin xl" id="h-colors">Màu sắc</h2>
+  <p class="body">Bảng màu "ô liu – chanh – kem" lấy cảm hứng từ dầu ô liu, bột mì và rau thơm. Olive và Cream là hai nền chính, Lime là màu nhấn. Tomato chỉ xuất hiện khi có lỗi hoặc khung giờ đã hết chỗ, để cảnh báo luôn nổi bật.</p>
+  <div class="swatches">
+<div class="swatch"><i style="background:#2e2c10"></i><div><b>Olive 900</b>#2E2C10<br><code>--olive-900</code><br>Nền tối, header khi cuộn, overlay</div></div>
+<div class="swatch"><i style="background:#49471c"></i><div><b>Olive 700</b>#49471C<br><code>--olive</code><br>Nền chính, chữ trên nền kem</div></div>
+<div class="swatch"><i style="background:#5c5a2c"></i><div><b>Olive 600</b>#5C5A2C<br><code>--olive-600</code><br>Viền / hover trên nền olive</div></div>
+<div class="swatch"><i style="background:#8b8960"></i><div><b>Olive 400</b>#8B8960<br><code>--olive-400</code><br>Chữ phụ cỡ lớn trên nền kem</div></div>
+<div class="swatch"><i style="background:#c3cd80"></i><div><b>Lime 500</b>#C3CD80<br><code>--lime-500</code><br>Trang trí, không dùng cho chữ</div></div>
+<div class="swatch"><i style="background:#d7dfa2"></i><div><b>Lime 300</b>#D7DFA2<br><code>--lime</code><br>Chữ trên olive, nút chính</div></div>
+<div class="swatch"><i style="background:#eef2d4"></i><div><b>Lime 100</b>#EEF2D4<br><code>--lime-100</code><br>Nền phụ, highlight</div></div>
+<div class="swatch"><i style="background:#fffef1"></i><div><b>Cream 50</b>#FFFEF1<br><code>--cream</code><br>Nền sáng, giấy, stamp</div></div>
+<div class="swatch"><i style="background:#f3f0dc"></i><div><b>Cream 200</b>#F3F0DC<br><code>--cream-200</code><br>Nền khối trên trang kem</div></div>
+<div class="swatch"><i style="background:#c4532e"></i><div><b>Tomato</b>#C4532E<br><code>--tomato</code><br>Chỉ cho lỗi / hết chỗ</div></div>
+  </div>
+  <h3 class="sg-sub">Cặp màu chữ / nền được dùng (WCAG 2.1)</h3>
+  <div class="pairs">
+<div style="background:#49471c;color:#d7dfa2;"><b>Aa Pasta</b>Lime trên Olive<br>6.8 : 1 · AA</div>
+<div style="background:#fffef1;color:#49471c;border:1px solid var(--line-on-cream);"><b>Aa Pasta</b>Olive trên Cream<br>9.4 : 1 · AAA</div>
+<div style="background:#2e2c10;color:#d7dfa2;"><b>Aa Pasta</b>Lime trên Olive 900<br>10.1 : 1 · AAA</div>
+<div style="background:#d7dfa2;color:#49471c;"><b>Aa Pasta</b>Olive trên Lime (nút)<br>6.8 : 1 · AA</div>
+<div style="background:#fffef1;color:#c4532e;border:1px solid var(--line-on-cream);"><b>Aa Pasta</b>Tomato trên Cream (lỗi)<br>4.5 : 1 · AA</div>
+<div style="background:#49471c;color:#f0a98f;"><b>Aa Pasta</b>Lỗi trên nền Olive<br>4.9 : 1 · AA</div>
+  </div>
+  <p class="body" style="margin-top:16px;font-size:13px">Không dùng Olive 400 hoặc Lime 500 cho chữ nhỏ trên nền kem (tương phản 3.5 : 1 và 1.7 : 1).</p>
+</section>
+
+<section class="sg-sec" id="sg-type" aria-labelledby="h-type">
+  <h2 class="thin xl" id="h-type">Typography</h2>
+  <p class="body">Ba họ chữ: <b>Display</b> đậm, hơi "thô" như chữ in mộc bản cho tiêu đề lớn; <b>Thin</b> mảnh, viết hoa cho tiêu đề phụ, nhãn, menu; <b>Body</b> cho đoạn văn. Chữ viết tay <b>Script</b> dùng tiết chế, mỗi màn hình tối đa một lần. Ramona (font gốc trong Figma) không có bản web miễn phí nên được thay bằng Rubik / Barlow có cùng cảm giác.</p>
+  <div class="type-row"><div class="meta"><b>Display / Hero</b>Rubik 800 · uppercase<br>clamp(46 → 80px) · lh .96<br>+ filter "rough" (thay Ramona Bold)</div><div><p class="display hero">Unwind</p></div></div>
+<div class="type-row"><div class="meta"><b>Display / H1</b>Rubik 800 · clamp(40 → 72px)</div><div><p class="display h1">A space to slow down</p></div></div>
+<div class="type-row"><div class="meta"><b>Display / H2</b>Rubik 800 · clamp(32 → 48px)</div><div><p class="display h2">Make a reservation</p></div></div>
+<div class="type-row"><div class="meta"><b>Thin / XL</b>Barlow 300 · uppercase<br>clamp(30 → 52px) · lh 1.12 (thay Ramona Light)</div><div><p class="thin xl">Every bowl begins with a pause</p></div></div>
+<div class="type-row"><div class="meta"><b>Thin / L</b>Barlow 300 · clamp(22 → 36px)</div><div><p class="thin l">A little corner away from the rush</p></div></div>
+<div class="type-row"><div class="meta"><b>Thin / M</b>Barlow 300 · clamp(18 → 24px)</div><div><p class="thin m">Golden shrimp · 189K</p></div></div>
+<div class="type-row"><div class="meta"><b>Eyebrow / Label</b>Barlow 400 · 15–16px · uppercase · +0.04em</div><div><p class="eyebrow">Choose your date</p></div></div>
+<div class="type-row"><div class="meta"><b>Lead</b>Roboto 300 · 16px · lh 1.3</div><div><p class="lead">Slow food, made by hand, for people who need a breath.</p></div></div>
+<div class="type-row"><div class="meta"><b>Body</b>Roboto 300 · 15px · lh 1.35 · max 620px</div><div><p class="body">We knead every batch in the morning, so the dough has time to rest before it meets the pan — just like you, before it meets the evening.</p></div></div>
+<div class="type-row"><div class="meta"><b>Script</b>Mrs Saint Delafield 400 · 44 → 66px<br>xoay −9°, "vẽ" từ trái sang phải</div><div><p><span class="script draw">For a while</span></p></div></div>
+</section>
+
+<section class="sg-sec" id="sg-buttons" aria-labelledby="h-buttons">
+  <h2 class="thin xl" id="h-buttons">Buttons &amp; states</h2>
+  <p class="body">Nút dạng viên thuốc (pill), chữ Thin viết hoa. Khi hover, một lớp màu "dâng lên như bột nở" từ dưới lên (dough fill, 380ms). Khi bấm, nút co 95%. Focus bằng bàn phím có vòng viền đôi.</p>
+  <h3 class="sg-sub">Trên nền Olive</h3>
+  <div class="panel-olive">
+    <div class="state-grid">
+      <div></div><div class="h">Default</div><div class="h">Hover</div><div class="h">Focus</div><div class="h">Pressed</div><div class="h">Disabled</div>
+      <div class="h">Primary</div><div><span class="btn ">Book now</span></div><div><span class="btn  is-hover">Book now</span></div><div><span class="btn  is-focus">Book now</span></div><div><span class="btn  is-active">Book now</span></div><div><span class="btn  is-disabled" aria-disabled="true">Book now</span></div>
+      <div class="h">Secondary</div><div><span class="btn btn-ghost">Read more</span></div><div><span class="btn btn-ghost is-hover">Read more</span></div><div><span class="btn btn-ghost is-focus">Read more</span></div><div><span class="btn btn-ghost is-active">Read more</span></div><div><span class="btn btn-ghost is-disabled" aria-disabled="true">Read more</span></div>
+      <div class="h">Large + icon</div><div><span class="btn btn-lg">Reserve<svg class="ico" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></span></div><div><span class="btn btn-lg is-hover">Reserve<svg class="ico" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></span></div><div><span class="btn btn-lg is-focus">Reserve<svg class="ico" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></span></div><div><span class="btn btn-lg is-active">Reserve<svg class="ico" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></span></div><div><span class="btn btn-lg is-disabled" aria-disabled="true">Reserve<svg class="ico" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></span></div>
+      <div class="h">Small</div><div><span class="btn btn-sm">View details</span></div><div><span class="btn btn-sm is-hover">View details</span></div><div><span class="btn btn-sm is-focus">View details</span></div><div><span class="btn btn-sm is-active">View details</span></div><div><span class="btn btn-sm is-disabled" aria-disabled="true">View details</span></div>
+    </div>
+  </div>
+  <h3 class="sg-sub">Trên nền Cream</h3>
+  <div class="panel-cream on-cream">
+    <div class="state-grid">
+      <div></div><div class="h">Default</div><div class="h">Hover</div><div class="h">Focus</div><div class="h">Pressed</div><div class="h">Disabled</div>
+      <div class="h">Primary olive</div><div><span class="btn btn-olive">Save recipe</span></div><div><span class="btn btn-olive is-hover">Save recipe</span></div><div><span class="btn btn-olive is-focus">Save recipe</span></div><div><span class="btn btn-olive is-active">Save recipe</span></div><div><span class="btn btn-olive is-disabled" aria-disabled="true">Save recipe</span></div>
+      <div class="h">Secondary</div><div><span class="btn btn-ghost on-cream">Read more</span></div><div><span class="btn btn-ghost on-cream is-hover">Read more</span></div><div><span class="btn btn-ghost on-cream is-focus">Read more</span></div><div><span class="btn btn-ghost on-cream is-active">Read more</span></div><div><span class="btn btn-ghost on-cream is-disabled" aria-disabled="true">Read more</span></div>
+    </div>
+  </div>
+  <h3 class="sg-sub">Trạng thái khác &amp; nút thử</h3>
+  <div class="panel-olive" style="display:flex;gap:24px;flex-wrap:wrap;align-items:center">
+    <span class="btn is-loading" aria-label="Đang gửi">Sending</span>
+    <button class="btn" type="button" data-demo-load>Bấm thử: loading</button>
+    <button class="btn btn-ghost" type="button" data-demo-toast>Bấm thử: toast</button>
+    <span class="chip">Chip / tag</span>
+    <a class="tlink" href="#sg-buttons">Text link</a>
+    <a class="tlink is-hover" href="#sg-buttons">Text link · hover</a>
+    <span class="cue" style="position:static">Scroll <svg viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M1 1l8 8 8-8"/></svg></span>
+  </div>
+  <table class="motion-table" style="margin-top:24px">
+    <tr><th>Thuộc tính</th><th>Primary</th><th>Secondary</th><th>Small / Large</th></tr>
+    <tr><td>Cao tối thiểu</td><td>32px</td><td>32px</td><td>26px / 44px</td></tr>
+    <tr><td>Padding</td><td>6 × 16px</td><td>6 × 16px</td><td>4 × 12 / 10 × 24px</td></tr>
+    <tr><td>Chữ</td><td colspan="3">Barlow 400 · 15px (13 / 17) · uppercase · +0.03em</td></tr>
+    <tr><td>Bo góc</td><td colspan="3">999px (pill)</td></tr>
+    <tr><td>Vùng chạm mobile</td><td colspan="3">≥ 44px chiều cao ở các nút chính trên màn 390</td></tr>
+  </table>
+</section>
+
+<section class="sg-sec" id="sg-forms" aria-labelledby="h-forms">
+  <h2 class="thin xl" id="h-forms">Form controls</h2>
+  <p class="body">Ô nhập cũng dạng pill, viền 1px theo màu chữ. Lỗi hiện ngay dưới ô bằng chữ, không chỉ bằng màu, và được đọc cho trình đọc màn hình.</p>
+  <div class="sg-grid2">
+    <div class="panel-olive" style="display:grid;gap:18px">
+      <label class="field"><span>Default</span><input class="input" placeholder="What should we call you?"></label>
+      <label class="field"><span>Hover</span><input class="input is-hover" placeholder="Hover"></label>
+      <label class="field"><span>Focus</span><input class="input is-focus" value="Minh Anh"></label>
+      <label class="field"><span>Error</span><input class="input is-invalid" value="09123" aria-invalid="true" aria-describedby="sg-err"><p class="err" id="sg-err">Please enter a valid phone number.</p></label>
+      <label class="field"><span>Disabled</span><input class="input" placeholder="Not available" disabled></label>
+      <label class="field"><span>Select</span><select class="select"><option>Hh:mm</option><option value="11:30">11:30</option><option value="12:30">12:30</option><option value="13:30">13:30</option><option value="14:30">14:30</option><option value="15:30">15:30</option><option value="16:30">16:30</option><option value="17:30">17:30</option><option value="18:30">18:30</option><option value="19:30">19:30</option><option value="20:30">20:30</option></select></label>
+      <label class="field"><span>Date</span><input class="input" type="date" data-min-today></label>
+    </div>
+    <div class="panel-olive" style="display:grid;gap:22px;align-content:start">
+      <div class="field"><span>Textarea</span><textarea class="textarea" placeholder="Anything we should know? Allergies, a birthday…"></textarea></div>
+      <div class="field"><span>Checkbox</span>
+        <label class="check"><input type="checkbox" checked> I agree that my photo may appear on the Moments wall.</label>
+        <label class="check"><input type="checkbox"> Send me a reminder the day before.</label>
+      </div>
+      <div class="field"><span>Stepper (khách)</span><div class="stepper" data-sg-stepper style="justify-self:start"><button type="button" aria-label="Bớt một khách">−</button><output>2</output><button type="button" aria-label="Thêm một khách">+</button></div></div>
+      <div class="field"><span>Time slots: default · hover · selected · full</span>
+        <div class="slots"><button class="slot" type="button">16:30</button><button class="slot is-hover" type="button">17:30</button><button class="slot is-on" type="button" aria-pressed="true">18:00</button><button class="slot is-full" type="button" disabled>19:30</button></div>
+      </div>
+      <div class="field"><span>Seats: default · hover · selected · taken</span>
+        <div style="display:flex;gap:14px"><span class="seat">5</span><span class="seat is-hover">6</span><span class="seat is-on">7</span><span class="seat is-taken">8</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sg-sec" id="sg-cards" aria-labelledby="h-cards">
+  <h2 class="thin xl" id="h-cards">Cards (rê chuột để xem hover)</h2>
+  <p class="body">Ảnh trong card phóng nhẹ (scale 1.06, 1.2s) khi hover. Card nghiêng sẽ thẳng lại và nhấc lên 8px. Thông tin phụ như giá trượt lên từ dưới.</p>
+  <div class="panel-olive">
+    <div class="sg-cards">
+      <div><p class="sg-sub" style="margin-top:0">Space card</p>
+        <a class="space-card" href="experience.html" style="--rot:-1deg;margin-top:0"><img src="assets/img/k/space-slowness.jpg" alt=""><div class="txt"><small>The Slowness</small><h3 class="thin">A little corner away from the rush.</h3><span class="btn btn-ghost btn-sm">Read more</span></div></a></div>
+      <div><p class="sg-sub" style="margin-top:0">Stamp (best seller)</p>
+        <div class="stamp-wrap"><a class="stamp" href="menu.html#dishes"><img src="assets/img/k/dish-golden-shrimp.jpg" alt=""><span class="name">Golden shrimp<br>pasta</span><span class="script">Best Seller</span></a></div>
+        <p class="sg-sub">Dish card</p>
+        <a class="dish" href="menu.html#carte" style="aspect-ratio:400/300"><img src="assets/img/dish-carbonara.jpg" alt=""><span class="nm">Carbonara</span><span class="badge">Chef’s pick</span><span class="more"><span class="price">169K</span><span class="tlink">View details +</span></span></a>
+      </div>
+      <div><p class="sg-sub" style="margin-top:0">Quote card</p>
+        <figure class="quote"><img src="assets/img/friends-dinner.jpg" alt=""><blockquote>“You can really taste the love in every bite.”</blockquote><figcaption>Linh P. · First-time guest</figcaption></figure></div>
+    </div>
+  </div>
+</section>
+
+<section class="sg-sec" id="sg-nav" aria-labelledby="h-nav">
+  <h2 class="thin xl" id="h-nav">Menu desktop</h2>
+  <p class="body">Header cố định cao 120px, trong suốt trên ảnh hero. Khi cuộn quá 80px, header thu còn 76px, nền Olive 900 mờ. Khi cuộn xuống thì ẩn đi, cuộn lên thì hiện lại. Link hover có gạch chân chạy từ trái sang; trang đang xem giữ gạch chân.</p>
+  <h3 class="sg-sub">Mặc định (trên hero)</h3>
+  <div class="demo-header"><header class="site-header">
+  <div class="bar">
+    <a class="logo" href="index.html" aria-label="KNEAD THE PASTA – home"><span class="logo-mark"></span></a>
+    <nav class="nav" aria-label="Main">
+      <a class="tlink" href="menu.html" aria-current="page">Menu</a>
+      <a class="tlink" href="experience.html">Experience</a>
+      <a class="tlink" href="story.html">Story</a>
+      <a class="tlink" href="moments.html">Moments</a>
+    </nav>
+    <a class="btn cta" href="reservation.html">Make a reservation</a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+</div>
+  <h3 class="sg-sub">Đã cuộn (76px, nền mờ)</h3>
+  <div class="demo-header" style="height:76px"><header class="site-header is-scrolled">
+  <div class="bar">
+    <a class="logo" href="index.html" aria-label="KNEAD THE PASTA – home"><span class="logo-mark"></span></a>
+    <nav class="nav" aria-label="Main">
+      <a class="tlink" href="menu.html">Menu</a>
+      <a class="tlink" href="experience.html">Experience</a>
+      <a class="tlink" href="story.html" aria-current="page">Story</a>
+      <a class="tlink" href="moments.html">Moments</a>
+    </nav>
+    <a class="btn cta" href="reservation.html">Make a reservation</a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+</div>
+  <table class="motion-table" style="margin-top:24px">
+    <tr><th>Phần tử</th><th>Quy cách</th></tr>
+    <tr><td>Logo</td><td>145px rộng (84px trên mobile), về trang chủ</td></tr>
+    <tr><td>Link</td><td>Barlow 400 · 15px · uppercase · cách nhau 48px · gạch chân 1px khi hover / đang xem (<code>aria-current</code>)</td></tr>
+    <tr><td>CTA</td><td>Primary button “Make a reservation”, luôn hiện ở góc phải</td></tr>
+    <tr><td>Breakpoint</td><td>≤ 900px: ẩn link, hiện nút burger</td></tr>
+  </table>
+</section>
+
+<section class="sg-sec" id="sg-mnav" aria-labelledby="h-mnav">
+  <h2 class="thin xl" id="h-mnav">Menu mobile: mở / đóng</h2>
+  <p class="body">Bấm vào burger: 3 vạch biến thành dấu ×, lớp menu mở ra theo hình tròn từ chính nút đó (700ms). Các link to, chữ mảnh, lần lượt trượt lên (mỗi link trễ 60ms), cuối cùng là nút BOOKING. Đóng bằng × hoặc phím Esc. Khi menu mở, trang phía sau bị khoá cuộn.</p>
+  <div style="display:flex;gap:40px;flex-wrap:wrap;align-items:flex-start">
+    <div><p class="sg-sub" style="margin-top:0">Đóng · bấm burger để thử</p>
+    <div class="mm-demo" data-mm-demo>
+      <div class="top"><span class="logo-mark"></span><button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div>
+      <div class="layer">
+        <a href="menu.html" style="--i:0">Menu</a><a href="experience.html" style="--i:1">Experience</a><a href="story.html" style="--i:2">Story</a><a href="moments.html" style="--i:3">Moments</a>
+        <span class="btn" style="--i:4">Booking</span>
+      </div>
+      <div class="body-demo"><i class="big"></i><i></i><i style="width:70%"></i><i style="width:85%"></i><i class="big" style="height:120px"></i></div>
+    </div>
+    </div>
+    <div><p class="sg-sub" style="margin-top:0">Mở</p>
+    <div class="mm-demo menu-open" data-mm-demo>
+      <div class="top"><span class="logo-mark"></span><button class="burger" type="button" aria-label="Close menu" aria-expanded="true"><span></span><span></span><span></span></button></div>
+      <div class="layer">
+        <a href="menu.html" style="--i:0">Menu</a><a href="experience.html" style="--i:1">Experience</a><a href="story.html" style="--i:2">Story</a><a href="moments.html" style="--i:3">Moments</a>
+        <span class="btn" style="--i:4">Booking</span>
+      </div>
+      <div class="body-demo"><i class="big"></i><i></i><i style="width:70%"></i><i style="width:85%"></i><i class="big" style="height:120px"></i></div>
+    </div>
+    </div>
+    <div style="flex:1;min-width:260px">
+      <table class="motion-table">
+        <tr><th>Bước</th><th>Hiệu ứng</th></tr>
+        <tr><td>1. Bấm burger</td><td>Vạch trên và dưới xoay ±45°, vạch giữa mờ dần · 380ms</td></tr>
+        <tr><td>2. Lớp menu</td><td><code>clip-path: circle()</code> mở rộng từ nút · 700ms · ease-knead</td></tr>
+        <tr><td>3. Link</td><td>Fade + trượt lên 16px · trễ 160ms + 60ms × thứ tự</td></tr>
+        <tr><td>4. Đóng</td><td>Ngược lại, khép hình tròn về nút ×</td></tr>
+      </table>
+      <p class="body" style="margin-top:18px">Bấm vào nút burger trong hai khung bên trái để thử. Bản thật: thu hẹp cửa sổ dưới 900px rồi bấm burger ở góc phải.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sg-sec" id="sg-mobile" aria-labelledby="h-mobile">
+  <h2 class="thin xl" id="h-mobile">Màn hình mobile 390 × 755</h2>
+  <p class="body">Hai trang mobile theo yêu cầu: Trang chủ và Trang đặt bàn ("yêu cầu thêm"). Hai khung dưới là trang thật đang chạy, có thể cuộn và bấm.</p>
+  <div class="sg-frames">
+    <div class="device"><div class="screen"><iframe src="index.html" title="Trang chủ trên mobile" loading="lazy"></iframe></div><p>Trang chủ</p></div>
+    <div class="device"><div class="screen"><iframe src="reservation.html" title="Trang đặt bàn trên mobile" loading="lazy"></iframe></div><p>Đặt bàn</p></div>
+  </div>
+</section>
+
+<section class="sg-sec" id="sg-motion" aria-labelledby="h-motion">
+  <h2 class="thin xl" id="h-motion">Hiệu ứng &amp; chuyển động</h2>
+  <p class="body">Chuyển động chậm, mềm như nhào bột, đúng tinh thần "slow down". Người dùng bật <em>Reduce motion</em> trong hệ điều hành sẽ được tắt hết chuyển động lớn.</p>
+  <h3 class="sg-sub">Easing (bấm để chạy)</h3>
+  <table class="motion-table" data-ease-table>
+    <tr><th>Token</th><th>Giá trị</th><th>Dùng cho</th><th>Xem</th></tr>
+    <tr><td><code>--ease-knead</code></td><td>cubic-bezier(.65, 0, .35, 1)</td><td>Màn chuyển trang, menu, dough fill</td><td><div class="ease-demo" style="--e:var(--ease-knead)"><i></i></div></td></tr>
+    <tr><td><code>--ease-out</code></td><td>cubic-bezier(.2, .7, .2, 1)</td><td>Hiện dần khi cuộn, ảnh phóng</td><td><div class="ease-demo" style="--e:var(--ease-out)"><i></i></div></td></tr>
+    <tr><td><code>--ease-spring</code></td><td>cubic-bezier(.34, 1.56, .64, 1)</td><td>Chip, slot, card nảy nhẹ</td><td><div class="ease-demo" style="--e:var(--ease-spring)"><i></i></div></td></tr>
+  </table>
+  <p style="margin-top:14px"><button class="btn btn-olive btn-sm" type="button" data-ease-go>Chạy lại</button></p>
+  <h3 class="sg-sub">Thời lượng</h3>
+  <table class="motion-table">
+    <tr><th>Token</th><th>Giá trị</th><th>Dùng cho</th></tr>
+    <tr><td><code>--t-fast</code></td><td>180ms</td><td>Hover ô nhập, slot, seat, checkbox</td></tr>
+    <tr><td><code>--t-base</code></td><td>380ms</td><td>Hover nút, link, card</td></tr>
+    <tr><td><code>--t-slow</code></td><td>700ms</td><td>Hiện dần khi cuộn, menu mobile</td></tr>
+  </table>
+  <h3 class="sg-sub">Danh sách hiệu ứng trên website</h3>
+  <table class="motion-table">
+    <tr><th>Hiệu ứng</th><th>Ở đâu</th><th>Mô tả</th></tr>
+    <tr><td>Chuyển trang "rèm bột"</td><td>Mọi link nội bộ</td><td>Rèm Olive kéo lên kèm logo (560ms), trang mới mở rèm ra</td></tr>
+    <tr><td>Hiện dần khi cuộn</td><td>Tiêu đề, card, ảnh</td><td>Fade + trượt lên 28px, so le 90–120ms</td></tr>
+    <tr><td>Khung pill tự vẽ</td><td>Hero các trang con</td><td>Viền oval mở ra từ giữa, sau đó chữ hiện ra</td></tr>
+    <tr><td>Chữ ký tay tự viết</td><td>Script "Unwind", "For a while"…</td><td>Chữ hiện dần từ trái sang phải như đang viết</td></tr>
+    <tr><td>Đèn đung đưa</td><td>Hero trang chủ</td><td>Đèn lắc nhẹ, quầng sáng chập chờn</td></tr>
+    <tr><td>Parallax</td><td>Ảnh hero, ảnh trôi</td><td>Ảnh trôi chậm hơn nội dung khi cuộn</td></tr>
+    <tr><td>Đếm số</td><td>Khối thống kê trang chủ</td><td>Số chạy từ 0 khi vào màn hình</td></tr>
+    <tr><td>Vòng bàn</td><td>Experience</td><td>Rê vào số bàn để xem ảnh khu vực, bấm để chọn</td></tr>
+    <tr><td>Tô bát pasta</td><td>Menu · Make your own</td><td>Bát xoay, ảnh nguyên liệu đổi theo lựa chọn, giá cập nhật</td></tr>
+    <tr><td>Vé xác nhận</td><td>Đặt bàn thành công</td><td>Dấu tick tự vẽ, vé răng cưa, tải file lịch .ics</td></tr>
+  </table>
+</section>
+
+<section class="sg-sec" id="sg-grid" aria-labelledby="h-grid">
+  <h2 class="thin xl" id="h-grid">Lưới &amp; khoảng cách</h2>
+  <p class="body">Desktop 1440: nội dung rộng tối đa 1260px, lề 90px, lưới 12 cột, khoảng cách cột 20px. Mobile 390: lề 20px, 1 cột. Khoảng cách theo bội số 4 / 8.</p>
+  <div class="panel-olive"><div class="grid-demo"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+  <h3 class="sg-sub">Thang khoảng cách</h3>
+  <div class="spacing-row"><div><i style="width:4px;height:4px"></i>4</div><div><i style="width:8px;height:8px"></i>8</div><div><i style="width:12px;height:12px"></i>12</div><div><i style="width:16px;height:16px"></i>16</div><div><i style="width:24px;height:24px"></i>24</div><div><i style="width:32px;height:32px"></i>32</div><div><i style="width:44px;height:44px"></i>44</div><div><i style="width:56px;height:56px"></i>56</div><div><i style="width:72px;height:72px"></i>72</div><div><i style="width:96px;height:96px"></i>96</div><div><i style="width:130px;height:130px"></i>130</div></div>
+  <table class="motion-table" style="margin-top:24px">
+    <tr><th>Breakpoint</th><th>Thay đổi chính</th></tr>
+    <tr><td>≥ 1200px</td><td>Bố cục desktop đầy đủ theo khung 1440</td></tr>
+    <tr><td>≤ 1000px</td><td>Lưới 3 cột còn 2 cột, khối 2 bên xếp dọc</td></tr>
+    <tr><td>≤ 900px</td><td>Header 76px, burger menu, ảnh trôi thành lưới</td></tr>
+    <tr><td>≤ 600px</td><td>1 cột, nút và ô nhập rộng hết khung, chữ hero nhỏ lại</td></tr>
+  </table>
+</section>
+
+<section class="sg-sec" id="sg-flow" aria-labelledby="h-flow">
+  <h2 class="thin xl" id="h-flow">User flow (prototype)</h2>
+  <p class="body">Luồng chính là đặt bàn. Trên trang chủ có form đặt nhanh; nếu giờ đã kín thì đề xuất 3 khung giờ gần nhất. Ô viền nét đứt là điểm rẽ nhánh. Bản demo: 18:30 và 19:30 luôn kín để thử nhánh "hết chỗ".</p>
+  <div class="panel-cream" style="display:grid;gap:18px">
+    <div class="flow"><span>Trang chủ</span><b>→</b><span>Form đặt nhanh</span><b>→</b><span class="dec">Còn chỗ?</span><b>→ có</b><span>Chọn chỗ ngồi + dịch vụ</span><b>→</b><span>Thông tin liên hệ</span><b>→</b><span>Vé xác nhận</span></div>
+    <div class="flow"><span class="dec">Còn chỗ?</span><b>→ không</b><span>3 giờ gợi ý</span><b>→</b><span>Chọn chỗ ngồi + dịch vụ</span></div>
+    <div class="flow"><span>Menu</span><b>→</b><span>Chọn tâm trạng</span><b>→</b><span>Món gợi ý</span><b>/</b><span>Tự làm pasta</span><b>→</b><span>Lưu công thức</span><b>→</b><span>Đặt bàn</span></div>
+    <div class="flow"><span>Experience</span><b>→</b><span>Chọn bàn trên vòng</span><b>→</b><span>Đặt bàn (bàn đã chọn sẵn)</span></div>
+    <div class="flow"><span>Moments</span><b>→</b><span>Chia sẻ khoảnh khắc</span><b>→</b><span>Tải ảnh</span><b>→</b><span>Cảm ơn</span><b>→</b><span>Ảnh xuất hiện trên tường</span></div>
+    <div class="flow"><span>Story</span><b>→</b><span>Liên hệ</span><b>→</b><span>Thông báo đã gửi</span></div>
+  </div>
+</section>
+
+<section class="sg-sec" id="sg-assets" aria-labelledby="h-assets">
+  <h2 class="thin xl" id="h-assets">Logo, minh hoạ, hình ảnh</h2>
+  <p class="body">Logo và hình minh hoạ nét vẽ tay được dùng làm mặt nạ (mask), nên tự đổi màu theo nền: Lime trên Olive, Olive trên Cream. Ảnh chụp ưu tiên ánh sáng ấm, bàn gỗ, tay người làm bếp; không dùng ảnh quá bão hoà.</p>
+  <div class="sg-grid2">
+    <div class="panel-olive" style="display:flex;gap:30px;align-items:center;flex-wrap:wrap"><span class="logo-mark"></span><span class="ill ill-plate-chef" style="width:90px"></span><span class="ill ill-tomato" style="width:140px"></span></div>
+    <div class="panel-cream" style="display:flex;gap:30px;align-items:center;flex-wrap:wrap"><span class="logo-mark"></span><span class="ill ill-plate-chef" style="width:90px"></span><span class="ill ill-tomato" style="width:140px"></span></div>
+  </div>
+</section>
+
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <a class="logo" href="index.html" aria-label="KNEAD THE PASTA – home"><span class="logo-mark"></span></a>
+      <div class="foot-col">
+        <h3>Explore</h3>
+        <ul><li><a class="tlink" href="menu.html">Menu</a></li><li><a class="tlink" href="experience.html">Experience</a></li><li><a class="tlink" href="story.html">Story</a></li><li><a class="tlink" href="moments.html">Moments</a></li></ul>
+      </div>
+      <div class="foot-col">
+        <h3>Visit</h3>
+        <ul><li><a class="tlink" href="reservation.html">Reservation</a></li><li><a class="tlink" href="story.html#visit">Contact</a></li></ul>
+      </div>
+      <div class="foot-col">
+        <h3>Hours</h3>
+        <ul><li>Monday - Sunday:</li><li>11:00 - 22:00</li><li>1st Floor, 0123 Complex, An Khanh, HCMC</li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom"><span>2026 KNEADTHEPASTA. All rights reserved.</span><span><a class="tlink" href="styleguide.html">UI style guide</a> &nbsp;·&nbsp; Reservation essential.</span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/styleguide.js" defer></script>
+</body>
+</html>

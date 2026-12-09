@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reservation – KNEAD THE PASTA</title>
+<meta name="description" content="Find a table at KNEAD THE PASTA: choose a day, your guests and a time.">
+<meta name="theme-color" content="#49471c">
+<meta property="og:title" content="Reservation – KNEAD THE PASTA">
+<meta property="og:description" content="Find a table at KNEAD THE PASTA: choose a day, your guests and a time.">
+<meta property="og:image" content="assets/img/k/dish-verde-calma.jpg">
+<link rel="icon" type="image/png" href="assets/brand/favicon.png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Mrs+Saint+Delafield&family=Roboto:wght@300;400;500;700&family=Rubik:wght@800&display=swap">
+<link rel="stylesheet" href="assets/css/main.css">
+<script>(function(d){d.className=d.className.replace('no-js','js');try{if(sessionStorage.getItem('kn-nav')){d.classList.add('is-arriving');sessionStorage.removeItem('kn-nav')}}catch(e){}})(document.documentElement)</script>
+</head>
+<body class="page-reservation">
+<a class="skip" href="#main">Skip to content</a>
+<div class="curtain" aria-hidden="true"><span class="logo-mark"></span></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="rough" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="1.5"/></filter></svg>
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="index.html" aria-label="KNEAD THE PASTA – home"><span class="logo-mark"></span></a>
+    <nav class="nav" aria-label="Main">
+      <a class="tlink" href="menu.html">Menu</a>
+      <a class="tlink" href="experience.html">Experience</a>
+      <a class="tlink" href="story.html">Story</a>
+      <a class="tlink" href="moments.html">Moments</a>
+    </nav>
+    <a class="btn cta" href="reservation.html">Make a reservation</a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav" aria-label="Mobile menu">
+  <ul>
+    <li><a class="mlink" style="--i:0" href="menu.html">Menu</a></li>
+    <li><a class="mlink" style="--i:1" href="experience.html">Experience</a></li>
+    <li><a class="mlink" style="--i:2" href="story.html">Story</a></li>
+    <li><a class="mlink" style="--i:3" href="moments.html">Moments</a></li>
+  </ul>
+  <div class="mnav-cta" style="--i:4"><a class="btn" href="reservation.html">Booking</a></div>
+  <div class="mnav-foot">
+    <p>Monday – Sunday<br>11:00 – 22:00<br>1st Floor, 0123 Complex,<br>An Khanh, HCMC</p>
+    <span class="ill ill-plate-chef" aria-hidden="true"></span>
+  </div>
+</div>
+<main id="main">
+<section class="phase-hero compact">
+  <div class="inner">
+    <div class="pill-frame reveal">
+      <span class="chip">Reservation</span>
+      <h1 class="thin"><span data-h-line>How was your day?<br>Let’s find a table for you.</span></h1>
+    </div>
+      <p class="lead reveal" style="--d:500ms">Choose a date, find your time and join with us.</p>
+      <ol class="progress reveal" style="--d:600ms" aria-label="Reservation steps"><li class="now" aria-current="step"><b>1</b>Time</li><li class=""><b>2</b>Seat & menu</li><li class=""><b>3</b>Details</li><li class=""><b>4</b>Done</li></ol>
+  </div>
+</section>
+
+<section class="sec-olive" id="check" style="padding:40px 0 140px">
+  <div class="wrap rsv">
+    <form class="rsv-form reveal" data-rsv1 novalidate>
+      <div class="row">
+        <label class="field s"><span>Choose your day</span><input class="input" type="date" name="date" required data-min-today></label>
+        <div class="field s guest"><span id="g-label">Guest</span>
+          <div class="stepper" role="group" aria-labelledby="g-label"><button type="button" data-step="-1" aria-label="Fewer guests">−</button><output name="guests" aria-live="polite">2</output><button type="button" data-step="1" aria-label="More guests">+</button></div>
+        </div>
+      </div>
+      <div data-normal>
+        <div class="field s"><span id="t-label">Choose your time</span></div>
+        <div class="slots" role="group" aria-labelledby="t-label" style="margin-top:12px"><button class="slot" type="button" data-time="11:30" aria-pressed="false">11:30</button><button class="slot" type="button" data-time="12:30" aria-pressed="false">12:30</button><button class="slot" type="button" data-time="13:30" aria-pressed="false">13:30</button><button class="slot" type="button" data-time="14:30" aria-pressed="false">14:30</button><button class="slot" type="button" data-time="15:30" aria-pressed="false">15:30</button><button class="slot" type="button" data-time="16:30" aria-pressed="false">16:30</button><button class="slot" type="button" data-time="17:30" aria-pressed="false">17:30</button><button class="slot" type="button" data-time="18:30" aria-pressed="false">18:30</button><button class="slot" type="button" data-time="19:30" aria-pressed="false">19:30</button><button class="slot" type="button" data-time="20:30" aria-pressed="false">20:30</button></div>
+      </div>
+      <div class="full-box is-hidden-step" data-full aria-live="assertive">
+        <p class="label s">Choose your time</p>
+        <p class="warn">Your time is fully booked!</p>
+        <p class="label s"><b>Future availability around your time:</b></p>
+        <div class="alts" data-alts></div>
+        <button class="btn btn-ghost btn-sm" type="button" data-change style="justify-self:start">Pick another day</button>
+      </div>
+      <p class="err" data-err></p>
+      <div class="actions"><button class="btn" type="submit" data-submit>Check available</button></div>
+    </form>
+    <aside class="rsv-side reveal" style="--d:150ms">
+      <div class="pic" data-side-pic><img src="assets/img/interior-lanterns.jpg" alt="Lantern-lit dining room at KNEAD"></div>
+      <div class="rsv-card is-hidden-step" data-card>
+        <div class="pic"><img src="assets/img/k/space-table.jpg" alt="Your table" loading="lazy"></div>
+        <div class="sum">
+          <h3>Your reservation</h3>
+          <dl><dt>Day</dt><dd data-s-date>–</dd><dt>Guest</dt><dd data-s-guests>2</dd><dt>Time</dt><dd data-s-time>–</dd><dt>Table</dt><dd data-s-table>We’ll pick a cosy one</dd></dl>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <a class="logo" href="index.html" aria-label="KNEAD THE PASTA – home"><span class="logo-mark"></span></a>
+      <div class="foot-col">
+        <h3>Explore</h3>
+        <ul><li><a class="tlink" href="menu.html">Menu</a></li><li><a class="tlink" href="experience.html">Experience</a></li><li><a class="tlink" href="story.html">Story</a></li><li><a class="tlink" href="moments.html">Moments</a></li></ul>
+      </div>
+      <div class="foot-col">
+        <h3>Visit</h3>
+        <ul><li><a class="tlink" href="reservation.html">Reservation</a></li><li><a class="tlink" href="story.html#visit">Contact</a></li></ul>
+      </div>
+      <div class="foot-col">
+        <h3>Hours</h3>
+        <ul><li>Monday - Sunday:</li><li>11:00 - 22:00</li><li>1st Floor, 0123 Complex, An Khanh, HCMC</li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom"><span>2026 KNEADTHEPASTA. All rights reserved.</span><span><a class="tlink" href="styleguide.html">UI style guide</a> &nbsp;·&nbsp; Reservation essential.</span></div>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/reservation.js" defer></script>
+</body>
+</html>
